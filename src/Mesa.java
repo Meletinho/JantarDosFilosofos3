@@ -107,7 +107,7 @@ public class Mesa {
     }
 
     public void imprimeGarfos() {
-        System.out.print("🍴  Garfos = [ ");
+        System.out.print("  Garfos = [ ");
         for (int i = 0; i < NR_FILOSOFOS; i++) {
             System.out.print((garfos[i] ? "LIVRE" : "OCUPADO") + " ");
         }
